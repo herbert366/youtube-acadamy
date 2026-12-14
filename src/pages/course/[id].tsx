@@ -13,15 +13,21 @@ export default function Course({ course }: { course: _Course }) {
       </section>
       <section className="flex flex-[0.7] p-6 flex-col gap-5 bg-zinc-800 rounded-xl">
         {course.lessons.map((v, i) => (
-          <div
-            className={`rounded-xl ${
-              vidData.id === v.id ? 'bg-red-700' : 'bg-zinc-600'
-            }  p-2 hover:bg-red-600 hover:cursor-pointer transition-all hover:scale-105 flex gap-2 items-center`}
-          >
-            <span className="bg-zinc-500 rounded-xl px-2 py-1">{i + 1}</span>
-            <div className=" " onClick={() => setVidData(v)}>
-              {v.name}
-            </div>
+          // <div
+          //   className={`rounded-xl ${
+          //     vidData.id === v.id ? 'bg-red-700' : 'bg-zinc-600'
+          //   }  p-2 hover:bg-red-600 hover:cursor-pointer transition-all hover:scale-105 flex gap-2 items-center`}
+          // >
+          // <img src={`https://img.youtube.com/vi/${v.id}/hqdefault.jpg`} />
+          //   <span className="bg-zinc-500 rounded-xl px-2 py-1">{i + 1}</span>
+          //   <div className=" " onClick={() => setVidData(v)}>
+          //     {v.name}
+          //   </div>
+          // </div>
+          <div>
+            <img src={`https://img.youtube.com/vi/${v.id}/hqdefault.jpg`} />
+            <h2>{v.name}</h2>
+            img
           </div>
         ))}
       </section>
